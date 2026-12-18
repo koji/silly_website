@@ -265,10 +265,8 @@
     to { transform: translateX(-25%); }
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .fill-track, .chev, .eu-af *, .socket::after { animation: none !important; }
-    .socket::after { opacity: .6; }
-  }
+  /* No prefers-reduced-motion shutoff: Windows' "Show animations" setting
+     makes Chrome report reduce, and the alarm should still move. */
 </style>
 </head>
 <body>
